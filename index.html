@@ -1,0 +1,2394 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>15億ラーメン企業の店舗バックヤードツアー｜天辺ダッシュカンパニー</title>
+<meta name="description" content="年商15億・グループ16店舗運営・創業20年。店長が変わっても売上が落ちない現場はどう作られているのか。6年・2000改善以上の仕組み化ノウハウを全公開。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --accent: #E63946;
+    --accent-dark: #C8202F;
+    --accent-soft: #FFF0F1;
+    --hot-pink: #E91E63;
+    --hot-pink-dark: #C2185B;
+    --gold: #D4A93A;
+    --ink: #2A2A2A;
+    --ink-soft: #5A5A5A;
+    --gray-900: #3A3A3A;
+    --gray-700: #6A6A6A;
+    --gray-500: #A0A0A0;
+    --gray-300: #D8D8D8;
+    --gray-200: #ECECEC;
+    --gray-100: #F7F5F1;
+    --cream: #FAF7F2;
+    --white: #FFFFFF;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #455D72;
+    background-image:
+      linear-gradient(rgba(69, 93, 114, 0.55), rgba(69, 93, 114, 0.55)),
+      url('public/images/ramen-bowls.png');
+    background-repeat: repeat;
+    background-size: auto, 220px auto;
+    background-attachment: fixed;
+    background-position: center top;
+  }
+
+  body {
+    font-family: 'Noto Sans JP', sans-serif;
+    color: var(--ink);
+    background: var(--white);
+    line-height: 1.8;
+    letter-spacing: 0.05em;
+    -webkit-font-smoothing: antialiased;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding-bottom: 84px;
+    box-shadow: 0 0 80px rgba(0,0,0,0.35);
+  }
+  @media (max-width: 768px) {
+    body { padding-bottom: 64px; }
+  }
+
+  .container {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  .section {
+    padding: 100px 0;
+    position: relative;
+  }
+
+  .section--black {
+    background: var(--cream);
+    color: var(--ink);
+  }
+
+  .section--dark {
+    background: var(--ink);
+    color: var(--white);
+  }
+
+  .section--gray {
+    background: var(--gray-100);
+  }
+
+  .section--accent {
+    background: var(--accent-soft);
+  }
+
+  .section-number {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--accent);
+    letter-spacing: 0.3em;
+    margin-bottom: 16px;
+    display: block;
+  }
+
+  .section-title {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 38px;
+    font-weight: 900;
+    line-height: 1.4;
+    letter-spacing: 0.08em;
+    margin-bottom: 48px;
+  }
+
+  .section-title--center {
+    text-align: center;
+  }
+
+  .section-title .accent {
+    color: var(--accent);
+  }
+
+  /* ===== TOP Banner ===== */
+  .top-banner {
+    width: 100%;
+    background: var(--white);
+    line-height: 0;
+  }
+  .top-banner-link {
+    display: block;
+    transition: opacity 0.25s ease;
+  }
+  .top-banner-link:hover { opacity: 0.92; }
+  .top-banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  /* ===== Scroll Arrow ===== */
+  .scroll-arrow {
+    background: var(--white);
+    text-align: center;
+    padding: 28px 0 36px;
+    line-height: 1;
+    overflow: visible;
+  }
+  .scroll-arrow--between {
+    background: transparent;
+    padding: 0;
+    margin: -36px 0;
+    position: relative;
+    z-index: 5;
+    pointer-events: none;
+  }
+  .scroll-arrow--between .scroll-arrow-icon {
+    width: 56px;
+    height: 56px;
+    font-size: 26px;
+  }
+  @media (max-width: 768px) {
+    .scroll-arrow--between { margin: -28px 0; }
+    .scroll-arrow--between .scroll-arrow-icon { width: 44px; height: 44px; font-size: 20px; }
+  }
+  .scroll-arrow-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--hot-pink) 0%, var(--hot-pink-dark) 100%);
+    color: var(--white);
+    font-size: 32px;
+    font-weight: 900;
+    box-shadow: 0 10px 24px rgba(233,30,99,0.45);
+    animation: arrow-bounce 1.4s ease-in-out infinite;
+  }
+  @keyframes arrow-bounce {
+    0%, 100% {
+      transform: translateY(0);
+      box-shadow: 0 10px 24px rgba(233,30,99,0.45);
+    }
+    50% {
+      transform: translateY(14px);
+      box-shadow: 0 4px 14px rgba(233,30,99,0.35);
+    }
+  }
+  @media (max-width: 768px) {
+    .scroll-arrow { padding: 20px 0 28px; }
+    .scroll-arrow-icon { width: 52px; height: 52px; font-size: 26px; }
+  }
+
+  /* ===== CTA Band (replaces hero) ===== */
+  .cta-band {
+    position: relative;
+    overflow: hidden;
+    background: var(--white);
+    padding: 64px 0 72px;
+    text-align: center;
+  }
+  .cta-band::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url('public/images/ramen-bowls.png');
+    background-size: 360px auto;
+    background-repeat: no-repeat;
+    background-position: center 30%;
+    opacity: 0.08;
+    z-index: 0;
+    pointer-events: none;
+  }
+  .cta-band-inner {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+  }
+  .cta-band-meta {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    color: var(--ink-soft);
+    margin-bottom: 28px;
+  }
+
+  .cta-band-headline {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 36px;
+  }
+  .cta-band-headline-date {
+    font-size: 72px;
+    font-weight: 900;
+    letter-spacing: 0.12em;
+    color: var(--ink);
+    line-height: 1.1;
+  }
+  .cta-band-headline-date .em {
+    color: var(--hot-pink);
+  }
+  .cta-band-headline-divider {
+    width: 80px;
+    height: 4px;
+    background: var(--hot-pink);
+    border-radius: 2px;
+  }
+  .cta-band-headline-sub {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    color: var(--ink-soft);
+  }
+  .cta-band-headline-em {
+    color: var(--hot-pink);
+    font-weight: 900;
+    font-size: 26px;
+    letter-spacing: 0.18em;
+    margin-left: 4px;
+  }
+  @media (max-width: 768px) {
+    .cta-band-headline-date { font-size: 40px; letter-spacing: 0.08em; }
+    .cta-band-headline-sub { font-size: 15px; letter-spacing: 0.15em; }
+    .cta-band-headline-em { font-size: 18px; }
+    .cta-band-headline-divider { width: 56px; height: 3px; }
+  }
+
+  /* ===== Deadline Block (supporting role) ===== */
+  .deadline-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: fit-content;
+    gap: 6px;
+    margin: 24px auto 0;
+    padding: 14px 28px;
+    background: var(--white);
+    color: var(--hot-pink-dark);
+    border: 2px solid var(--hot-pink);
+    border-radius: 10px;
+    box-shadow: 0 6px 16px rgba(233,30,99,0.15);
+    position: relative;
+    overflow: hidden;
+  }
+  .deadline-block-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.3em;
+    color: var(--hot-pink);
+  }
+  .deadline-block-date {
+    font-size: 26px;
+    font-weight: 900;
+    letter-spacing: 0.06em;
+    line-height: 1.1;
+    color: var(--ink);
+  }
+  .deadline-block-date .deadline-block-time {
+    color: var(--hot-pink);
+    font-size: 22px;
+    margin-left: 6px;
+    letter-spacing: 0.04em;
+  }
+  .deadline-block-note {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    color: var(--ink-soft);
+  }
+  @media (max-width: 768px) {
+    .deadline-block { padding: 12px 18px; }
+    .deadline-block-label { font-size: 10px; letter-spacing: 0.22em; }
+    .deadline-block-date { font-size: 20px; }
+    .deadline-block-date .deadline-block-time { font-size: 16px; }
+    .deadline-block-note { font-size: 10px; letter-spacing: 0.15em; }
+  }
+
+  /* ===== Person accent illustrations ===== */
+  .person-accent {
+    display: block;
+    margin: 0 auto 32px;
+    width: 320px;
+    height: 320px;
+    object-fit: contain;
+    mix-blend-mode: darken;
+  }
+  .person-accent--right {
+    position: absolute;
+    right: 24px;
+    top: 24px;
+    width: 200px;
+    height: 200px;
+    opacity: 0.98;
+    mix-blend-mode: darken;
+  }
+  @media (max-width: 768px) {
+    .person-accent { width: 220px; height: 220px; }
+    .person-accent--right { width: 120px; height: 120px; right: 12px; top: 12px; }
+  }
+
+  /* ===== HERO (legacy, kept for safety; section deleted in body) ===== */
+  .hero {
+    background: linear-gradient(135deg, #FFFFFF 0%, #FAF7F2 50%, #FFF0F1 100%);
+    color: var(--ink);
+    padding: 80px 0 100px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -200px;
+    right: -200px;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(230,57,70,0.10) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -150px;
+    left: -150px;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(212,169,58,0.10) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+
+  .hero-inner {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+  }
+
+  .hero-badge {
+    display: inline-block;
+    background: var(--accent);
+    color: var(--white);
+    padding: 8px 24px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    margin-bottom: 32px;
+    border-radius: 2px;
+  }
+
+  /* ===== 無料ご招待 リボン (HERO上部) ===== */
+  .free-ribbon {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%);
+    color: var(--white);
+    padding: 18px 24px;
+    margin-bottom: 40px;
+    border-radius: 999px;
+    box-shadow: 0 12px 36px rgba(230,57,70,0.35);
+    max-width: 560px;
+    margin-left: auto;
+    margin-right: auto;
+    animation: ribbon-pulse 2.4s ease-in-out infinite;
+  }
+  .free-ribbon::before,
+  .free-ribbon::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: rgba(255,255,255,0.5);
+  }
+  .free-ribbon-icon {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 22px;
+    font-weight: 900;
+  }
+  .free-ribbon-text {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 26px;
+    font-weight: 900;
+    letter-spacing: 0.25em;
+    white-space: nowrap;
+  }
+  .free-ribbon-text .em {
+    font-size: 30px;
+    color: #FFE9C4;
+  }
+  @keyframes ribbon-pulse {
+    0%, 100% { transform: scale(1); box-shadow: 0 12px 36px rgba(230,57,70,0.35); }
+    50% { transform: scale(1.02); box-shadow: 0 16px 44px rgba(230,57,70,0.5); }
+  }
+
+  /* ===== 無料ご招待 巨大表示 (CLOSING) ===== */
+  .free-mega {
+    display: inline-block;
+    position: relative;
+    margin: 0 auto 40px;
+    padding: 28px 56px;
+    background: var(--white);
+    border: 3px solid var(--accent);
+    border-radius: 16px;
+    box-shadow: 0 16px 48px rgba(230,57,70,0.18);
+  }
+  .free-mega::before {
+    content: 'EXCLUSIVE';
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--accent);
+    color: var(--white);
+    padding: 5px 20px;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 0.3em;
+    border-radius: 999px;
+  }
+  .free-mega-label {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--ink-soft);
+    letter-spacing: 0.3em;
+    margin-bottom: 8px;
+  }
+  .free-mega-text {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 56px;
+    font-weight: 900;
+    color: var(--accent);
+    letter-spacing: 0.15em;
+    line-height: 1.1;
+  }
+  .free-mega-text .yen {
+    font-size: 32px;
+    color: var(--ink-soft);
+    text-decoration: line-through;
+    margin-right: 12px;
+    letter-spacing: 0.05em;
+  }
+
+  .hero-company {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 16px;
+    color: var(--gray-700);
+    letter-spacing: 0.3em;
+    margin-bottom: 24px;
+  }
+
+  .hero-title {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 56px;
+    font-weight: 900;
+    line-height: 1.3;
+    letter-spacing: 0.05em;
+    margin-bottom: 32px;
+    color: var(--ink);
+  }
+
+  .hero-title .red {
+    color: var(--accent);
+  }
+
+  .hero-sub {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.7;
+    color: var(--ink-soft);
+    margin-bottom: 48px;
+    letter-spacing: 0.08em;
+  }
+
+  .hero-meta {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin-bottom: 48px;
+    flex-wrap: wrap;
+  }
+
+  .hero-meta-item {
+    text-align: center;
+  }
+
+  .hero-meta-value {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 36px;
+    font-weight: 900;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+
+  .hero-meta-label {
+    font-size: 13px;
+    color: var(--gray-700);
+    letter-spacing: 0.2em;
+  }
+
+  /* ===== CTA Button ===== */
+  .cta-button {
+    display: inline-block;
+    background: #2563EB;
+    color: var(--white);
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: 0.15em;
+    padding: 24px 64px;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background 0.3s ease;
+    box-shadow: 0 8px 24px rgba(37,99,235,0.32);
+    position: relative;
+    overflow: hidden;
+    animation: cta-pulse 1.8s ease-in-out infinite;
+  }
+
+  .cta-button::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -75%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(120deg, transparent 0%, rgba(255,255,255,0.45) 50%, transparent 100%);
+    transform: skewX(-20deg);
+    animation: cta-shine 2.8s ease-in-out infinite;
+  }
+
+  .cta-button:hover {
+    background: #1D4ED8;
+  }
+
+  @keyframes cta-pulse {
+    0%, 100% {
+      transform: translateY(0);
+      box-shadow: 0 8px 24px rgba(37,99,235,0.32);
+    }
+    50% {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 38px rgba(37,99,235,0.55);
+    }
+  }
+
+  @keyframes cta-shine {
+    0% { left: -75%; }
+    60%, 100% { left: 125%; }
+  }
+
+  /* ===== Countdown (used inside floating band) ===== */
+  .cd-cell {
+    background: linear-gradient(135deg, var(--hot-pink) 0%, var(--hot-pink-dark) 100%);
+    color: var(--white);
+    padding: 12px 18px;
+    border-radius: 8px;
+    min-width: 76px;
+    box-shadow: 0 8px 20px rgba(233,30,99,0.3);
+  }
+  .cd-num {
+    font-size: 30px;
+    font-weight: 900;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.02em;
+  }
+  .cd-unit {
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    margin-top: 6px;
+    opacity: 0.95;
+  }
+  @media (max-width: 768px) {
+    .cd-cell { padding: 8px 10px; min-width: 60px; }
+    .cd-num { font-size: 22px; }
+    .cd-unit { font-size: 10px; margin-top: 4px; }
+  }
+
+  /* ===== Floating Bottom Band ===== */
+  .floating-band {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 100;
+    background: linear-gradient(90deg, var(--hot-pink-dark) 0%, var(--hot-pink) 50%, var(--hot-pink-dark) 100%);
+    background-size: 200% 100%;
+    color: var(--white);
+    box-shadow: 0 -10px 32px rgba(233,30,99,0.45);
+    animation: band-shine 5s linear infinite;
+  }
+  @keyframes band-shine {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 200% 50%; }
+  }
+  .floating-band-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 12px 24px;
+  }
+  .floating-countdown {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--white);
+  }
+  .floating-countdown-label {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    white-space: nowrap;
+    line-height: 1.1;
+  }
+  .floating-countdown-badge {
+    display: inline-block;
+    background: #FFD93D;
+    color: #B22600;
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 0.2em;
+    padding: 3px 12px;
+    border-radius: 999px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.18);
+    animation: badge-pulse 1.4s ease-in-out infinite;
+  }
+  .floating-countdown-deadline {
+    font-size: 16px;
+    font-weight: 900;
+    letter-spacing: 0.16em;
+    color: var(--white);
+    text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+  }
+  @keyframes badge-pulse {
+    0%, 100% { transform: scale(1); }
+    50%      { transform: scale(1.07); }
+  }
+  .floating-countdown .cd-cell {
+    background: var(--white);
+    color: var(--hot-pink-dark);
+    padding: 6px 12px;
+    min-width: 58px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.18);
+    border-radius: 8px;
+  }
+  .floating-countdown .cd-num {
+    font-size: 24px;
+    font-weight: 900;
+    color: var(--hot-pink-dark);
+  }
+  .floating-countdown .cd-unit {
+    font-size: 10px;
+    margin-top: 2px;
+    letter-spacing: 0.18em;
+    color: var(--ink-soft);
+    font-weight: 700;
+  }
+  .floating-band-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: linear-gradient(180deg, #3B82F6 0%, #2563EB 50%, #1D4ED8 100%);
+    color: var(--white);
+    font-weight: 900;
+    font-size: 20px;
+    letter-spacing: 0.12em;
+    padding: 16px 36px;
+    border-radius: 999px;
+    text-decoration: none;
+    box-shadow:
+      0 4px 0 #1E40AF,
+      0 10px 24px rgba(37, 99, 235, 0.55),
+      inset 0 2px 0 rgba(255,255,255,0.35);
+    text-shadow: 0 1px 2px rgba(0,0,0,0.25);
+    white-space: nowrap;
+    animation: cta-bounce 1.5s ease-in-out infinite;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .floating-band-cta:hover {
+    transform: translateY(-2px) scale(1.04);
+    box-shadow:
+      0 6px 0 #1E40AF,
+      0 14px 30px rgba(37, 99, 235, 0.65),
+      inset 0 2px 0 rgba(255,255,255,0.4);
+  }
+  @keyframes cta-bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+  }
+  @media (max-width: 768px) {
+    .floating-band-inner { padding: 10px 12px; gap: 8px; }
+    .floating-countdown-label { display: none; }
+    .floating-countdown { gap: 4px; }
+    .floating-countdown .cd-cell { padding: 4px 6px; min-width: 40px; }
+    .floating-countdown .cd-num { font-size: 17px; }
+    .floating-countdown .cd-unit { font-size: 8px; margin-top: 1px; letter-spacing: 0.12em; }
+    .floating-band-cta { padding: 12px 18px; font-size: 14px; letter-spacing: 0.06em; }
+  }
+
+  .cta-button--large {
+    font-size: 24px;
+    padding: 28px 80px;
+  }
+
+  .cta-button--xl {
+    font-size: 30px;
+    padding: 30px 72px;
+    letter-spacing: 0.18em;
+    border-radius: 14px;
+    background: linear-gradient(180deg, #3B82F6 0%, #2563EB 50%, #1D4ED8 100%);
+    color: var(--white);
+    box-shadow:
+      0 6px 0 #1E40AF,
+      0 14px 28px rgba(37, 99, 235, 0.55),
+      inset 0 2px 0 rgba(255,255,255,0.35);
+    text-shadow: 0 2px 4px rgba(0,0,0,0.25);
+    animation: cta-xl-pulse 1.4s ease-in-out infinite;
+  }
+  .cta-button--xl:hover {
+    background: linear-gradient(180deg, #4F8EF7 0%, #2D6EF0 50%, #1E40AF 100%);
+    transform: translateY(-2px);
+    box-shadow:
+      0 8px 0 #1E40AF,
+      0 18px 32px rgba(37, 99, 235, 0.65),
+      inset 0 2px 0 rgba(255,255,255,0.4);
+  }
+  .cta-button--xl:active {
+    transform: translateY(4px);
+    box-shadow:
+      0 2px 0 #1E40AF,
+      0 6px 16px rgba(37, 99, 235, 0.45),
+      inset 0 2px 0 rgba(255,255,255,0.3);
+  }
+  .cta-button--xl::before {
+    content: '▶';
+    display: inline-block;
+    margin-right: 14px;
+    font-size: 18px;
+    transform: translateY(-3px);
+    color: #DBEAFE;
+  }
+  .cta-button--xl::after {
+    background: linear-gradient(120deg, transparent 0%, rgba(255,255,255,0.6) 50%, transparent 100%);
+  }
+  @keyframes cta-xl-pulse {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50%      { transform: translateY(-6px) scale(1.025); }
+  }
+
+  .cta-deadline {
+    margin-top: 20px;
+    font-size: 14px;
+    color: var(--gray-500);
+    letter-spacing: 0.15em;
+  }
+
+  .cta-band-meta-em {
+    color: var(--hot-pink);
+    font-weight: 900;
+    font-size: 16px;
+    letter-spacing: 0.18em;
+    margin-left: 6px;
+  }
+
+  .cta-band--mid {
+    background: var(--gray-100);
+  }
+  .cta-band--mid::before {
+    opacity: 0.05;
+  }
+  .cta-band-mid-lead {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 900;
+    line-height: 1.7;
+    color: var(--ink);
+    letter-spacing: 0.08em;
+    margin-bottom: 32px;
+  }
+  @media (max-width: 768px) {
+    .cta-band-mid-lead { font-size: 15px; }
+  }
+
+  @media (max-width: 768px) {
+    .cta-button--xl {
+      font-size: 20px;
+      padding: 22px 32px;
+      width: 92%;
+      max-width: 360px;
+    }
+  }
+
+  /* ===== Section 2: Target ===== */
+  .target-box {
+    background: var(--white);
+    border: 2px solid var(--accent);
+    padding: 56px 48px;
+    text-align: center;
+    position: relative;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(230,57,70,0.08);
+  }
+
+  .target-label {
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--accent);
+    color: var(--white);
+    padding: 8px 32px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+  }
+
+  .target-list {
+    list-style: none;
+    text-align: left;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .target-list li {
+    padding: 16px 0 16px 40px;
+    position: relative;
+    font-size: 18px;
+    font-weight: 700;
+    border-bottom: 1px solid var(--gray-200);
+  }
+
+  .target-list li:last-child {
+    border-bottom: none;
+  }
+
+  .target-list li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    top: 16px;
+    color: var(--accent);
+    font-weight: 900;
+    font-size: 22px;
+  }
+
+  .target-warning {
+    margin-top: 32px;
+    padding: 16px;
+    background: var(--gray-100);
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--accent);
+    letter-spacing: 0.1em;
+  }
+
+  /* ===== Section 3: Problems ===== */
+  .problem-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .problem-card {
+    background: var(--white);
+    border-left: 4px solid var(--accent);
+    padding: 40px 32px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+    border-radius: 4px;
+  }
+
+  .problem-num {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 48px;
+    font-weight: 900;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 16px;
+  }
+
+  .problem-title {
+    font-size: 22px;
+    font-weight: 900;
+    margin-bottom: 16px;
+    letter-spacing: 0.08em;
+    color: var(--ink);
+  }
+
+  .problem-desc {
+    font-size: 15px;
+    color: var(--ink-soft);
+    line-height: 1.8;
+  }
+
+  /* ===== Section 4: Story ===== */
+  .story-timeline {
+    position: relative;
+    padding-left: 40px;
+  }
+
+  .story-timeline::before {
+    content: '';
+    position: absolute;
+    left: 14px;
+    top: 8px;
+    bottom: 8px;
+    width: 2px;
+    background: var(--accent);
+  }
+
+  .story-item {
+    position: relative;
+    margin-bottom: 48px;
+  }
+
+  .story-item:last-child {
+    margin-bottom: 0;
+  }
+
+  .story-item::before {
+    content: '';
+    position: absolute;
+    left: -34px;
+    top: 8px;
+    width: 18px;
+    height: 18px;
+    background: var(--accent);
+    border-radius: 50%;
+    border: 4px solid var(--white);
+    box-shadow: 0 0 0 2px var(--accent);
+  }
+
+  .story-year {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 14px;
+    color: var(--accent);
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    margin-bottom: 8px;
+  }
+
+  .story-title {
+    font-size: 22px;
+    font-weight: 900;
+    margin-bottom: 12px;
+    letter-spacing: 0.05em;
+  }
+
+  .story-desc {
+    font-size: 16px;
+    color: var(--gray-700);
+    line-height: 1.9;
+  }
+
+  /* ===== Section 5: Challenges ===== */
+  .crisis-headline {
+    font-size: 56px;
+    line-height: 1.35;
+    letter-spacing: 0.06em;
+  }
+  .crisis-broken {
+    display: inline-block;
+    color: var(--accent);
+    font-size: 1.15em;
+    letter-spacing: 0.08em;
+    margin-top: 8px;
+    animation: crisis-shake 2.6s ease-in-out infinite;
+    transform-origin: center;
+  }
+  @keyframes crisis-shake {
+    0%, 86%, 100% { transform: translate(0, 0) rotate(0); }
+    88% { transform: translate(-2px, 1px) rotate(-1deg); }
+    90% { transform: translate(2px, -1px) rotate(1deg); }
+    92% { transform: translate(-2px, 0) rotate(-0.5deg); }
+    94% { transform: translate(2px, 1px) rotate(0.5deg); }
+  }
+  @media (max-width: 768px) {
+    .crisis-headline { font-size: 30px; line-height: 1.4; }
+  }
+
+  .challenge-stat {
+    text-align: center;
+    margin-bottom: 48px;
+  }
+
+  .challenge-stat-big {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 96px;
+    font-weight: 900;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 16px;
+    letter-spacing: 0.02em;
+  }
+  .challenge-stat-broken {
+    position: relative;
+    display: inline-block;
+  }
+  .challenge-stat-broken::after {
+    content: '';
+    position: absolute;
+    left: -8%;
+    right: -8%;
+    top: 50%;
+    height: 8px;
+    background: var(--accent);
+    transform: translateY(-50%) rotate(-6deg);
+    border-radius: 4px;
+    box-shadow: 0 4px 10px rgba(230,57,70,0.45);
+  }
+
+  .challenge-stat-label {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--ink-soft);
+    letter-spacing: 0.15em;
+  }
+
+  .challenge-text {
+    max-width: 720px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 18px;
+    line-height: 2.2;
+    color: var(--ink);
+  }
+
+  .challenge-text strong {
+    color: var(--accent);
+    font-weight: 900;
+  }
+
+  /* ===== Section 6: Stance ===== */
+  .stance-quote {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .stance-quote-mark {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 80px;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 16px;
+  }
+
+  .stance-text {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.8;
+    margin-bottom: 32px;
+    letter-spacing: 0.08em;
+  }
+
+  .stance-mission {
+    display: inline-block;
+    padding: 16px 40px;
+    background: var(--white);
+    color: var(--ink);
+    border: 2px solid var(--accent);
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    border-radius: 4px;
+    box-shadow: 0 4px 16px rgba(230,57,70,0.10);
+  }
+
+  .stance-mission .accent {
+    color: var(--accent);
+  }
+
+  /* ===== Section 7: Realization ===== */
+  .realization-next {
+    margin-top: 36px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 900;
+    letter-spacing: 0.1em;
+    color: var(--ink);
+    line-height: 1.7;
+  }
+
+  .realization-future {
+    position: relative;
+    margin: 20px auto 0;
+    max-width: 720px;
+    padding: 32px 32px 28px;
+    background: linear-gradient(135deg, #1A1F36 0%, #2E1A47 100%);
+    color: var(--white);
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 14px 32px rgba(46,26,71,0.35);
+  }
+  .realization-future-tag {
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(135deg, #00D4FF 0%, #5B6DFF 100%);
+    color: var(--white);
+    padding: 5px 22px;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 0.3em;
+    border-radius: 999px;
+    box-shadow: 0 4px 12px rgba(91,109,255,0.45);
+  }
+  .realization-future-text {
+    font-size: 32px;
+    font-weight: 900;
+    letter-spacing: 0.08em;
+    line-height: 1.4;
+  }
+  .realization-future-text .ai-em {
+    display: inline-block;
+    background: linear-gradient(135deg, #00D4FF 0%, #5B6DFF 50%, #FF4DAA 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 1.25em;
+    letter-spacing: 0.05em;
+    margin-right: 4px;
+  }
+  .realization-future-text .accent {
+    color: #FF7AB6;
+  }
+
+  @media (max-width: 768px) {
+    .realization-next { font-size: 16px; margin-top: 24px; }
+    .realization-future { padding: 26px 20px 22px; }
+    .realization-future-text { font-size: 22px; }
+    .realization-future-tag { font-size: 10px; padding: 4px 16px; }
+  }
+
+  .realization-box {
+    background: var(--white);
+    border: 2px solid var(--accent);
+    padding: 56px 48px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 8px 32px rgba(230,57,70,0.08);
+  }
+
+  .realization-arrow {
+    font-size: 32px;
+    color: var(--accent);
+    margin: 16px 0;
+  }
+
+  .realization-from {
+    font-size: 20px;
+    color: var(--gray-500);
+    text-decoration: line-through;
+    margin-bottom: 16px;
+  }
+
+  .realization-to {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 36px;
+    font-weight: 900;
+    color: var(--accent);
+    letter-spacing: 0.08em;
+    line-height: 1.5;
+  }
+
+  /* ===== Section 8: 6 Years ===== */
+  .years-hero {
+    text-align: center;
+    margin-bottom: 64px;
+  }
+
+  .years-big {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 140px;
+    font-weight: 900;
+    line-height: 1;
+    color: var(--accent);
+    letter-spacing: 0.02em;
+  }
+
+  .years-big-unit {
+    font-size: 48px;
+    color: var(--ink);
+  }
+
+  .years-label {
+    font-size: 20px;
+    font-weight: 700;
+    margin-top: 16px;
+    letter-spacing: 0.15em;
+  }
+
+  .years-flow {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .years-step {
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-top: 3px solid var(--accent);
+    padding: 24px;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    border-radius: 6px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.04);
+  }
+
+  /* ===== Section 9: 4 Improvements ===== */
+  .improve-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .improve-card {
+    background: var(--white);
+    padding: 40px 32px;
+    border-top: 4px solid var(--accent);
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    position: relative;
+  }
+
+  .improve-num {
+    position: absolute;
+    top: -20px;
+    right: 24px;
+    background: var(--accent);
+    color: var(--white);
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 24px;
+    font-weight: 900;
+  }
+
+  .improve-title {
+    font-size: 20px;
+    font-weight: 900;
+    margin-bottom: 16px;
+    letter-spacing: 0.05em;
+    line-height: 1.5;
+    padding-right: 56px;
+  }
+
+  .improve-result {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 24px;
+    font-weight: 900;
+    color: var(--accent);
+    margin-bottom: 8px;
+  }
+
+  .improve-desc {
+    font-size: 14px;
+    color: var(--gray-700);
+    line-height: 1.8;
+  }
+
+  /* ===== Section 10: 3 Pillars ===== */
+  .pillar-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .pillar-card {
+    padding: 48px 32px;
+    text-align: center;
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.04);
+    transition: all 0.3s;
+  }
+
+  .pillar-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    border-color: var(--accent);
+  }
+
+  .pillar-num {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--accent);
+    letter-spacing: 0.3em;
+    margin-bottom: 16px;
+  }
+
+  .pillar-icon {
+    width: 72px;
+    height: 72px;
+    background: var(--accent-soft);
+    border: 2px solid var(--accent);
+    border-radius: 50%;
+    margin: 0 auto 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent);
+    font-size: 28px;
+    font-weight: 900;
+    font-family: 'Noto Sans JP', sans-serif;
+  }
+
+  .pillar-title {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 22px;
+    font-weight: 900;
+    margin-bottom: 12px;
+    letter-spacing: 0.1em;
+  }
+
+  .pillar-desc {
+    font-size: 14px;
+    color: var(--gray-700);
+    line-height: 1.8;
+  }
+
+  /* ===== Section 11: Gifts ===== */
+  .gift-intro {
+    text-align: center;
+    font-size: 18px;
+    color: var(--ink-soft);
+    margin-bottom: 48px;
+    letter-spacing: 0.1em;
+  }
+
+  .gift-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .gift-card {
+    background: var(--white);
+    border: 2px solid var(--gold);
+    padding: 40px 24px;
+    text-align: center;
+    position: relative;
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(212,169,58,0.12);
+  }
+
+  .gift-badge {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--gold);
+    color: var(--white);
+    padding: 4px 16px;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 0.2em;
+    border-radius: 2px;
+  }
+
+  .gift-num {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 32px;
+    font-weight: 900;
+    color: var(--gold);
+    margin-bottom: 16px;
+    margin-top: 8px;
+  }
+
+  .gift-title {
+    font-size: 17px;
+    font-weight: 900;
+    color: var(--ink);
+    line-height: 1.6;
+    letter-spacing: 0.05em;
+  }
+
+  .gift-illustration {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 24px 16px;
+  }
+  .gift-illustration img {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+    margin-bottom: 12px;
+  }
+  .gift-illustration-text {
+    font-size: 15px;
+    font-weight: 900;
+    color: var(--accent);
+    line-height: 1.6;
+    letter-spacing: 0.08em;
+  }
+  @media (max-width: 768px) {
+    .gift-illustration { padding: 16px; }
+    .gift-illustration img { width: 140px; height: 140px; }
+    .gift-illustration-text { font-size: 13px; }
+  }
+
+  /* ===== Section 12: Pricing ===== */
+  .price-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .price-card {
+    background: var(--white);
+    border: 2px solid var(--gray-200);
+    padding: 48px 32px;
+    text-align: center;
+    position: relative;
+  }
+
+  .price-card--primary {
+    border-color: var(--accent);
+    background: var(--white);
+    transform: scale(1.02);
+  }
+
+  .price-card--primary::before {
+    content: 'メイン';
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--accent);
+    color: var(--white);
+    padding: 4px 24px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+  }
+
+  .price-target {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 24px;
+    letter-spacing: 0.1em;
+  }
+
+  .price-amount {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 56px;
+    font-weight: 900;
+    color: var(--black);
+    line-height: 1;
+    letter-spacing: 0.02em;
+  }
+
+  .price-card--primary .price-amount {
+    color: var(--accent);
+  }
+
+  .price-unit {
+    font-size: 20px;
+    color: var(--gray-500);
+    margin-left: 4px;
+  }
+
+  .price-note {
+    font-size: 13px;
+    color: var(--gray-500);
+    margin-top: 12px;
+    letter-spacing: 0.05em;
+  }
+
+  .price-payment {
+    margin: 32px auto 0;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--ink);
+    letter-spacing: 0.1em;
+  }
+  .price-payment strong {
+    color: var(--accent);
+    font-size: 22px;
+    margin: 0 4px;
+  }
+  .price-warning {
+    max-width: 720px;
+    margin: 20px auto 0;
+    padding: 18px 24px;
+    background: var(--white);
+    border: 2px solid var(--accent);
+    color: var(--accent);
+    text-align: center;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    line-height: 1.7;
+    border-radius: 8px;
+  }
+  .price-warning strong {
+    color: var(--accent);
+    font-size: 17px;
+  }
+  @media (max-width: 768px) {
+    .price-payment { font-size: 15px; }
+    .price-payment strong { font-size: 18px; }
+    .price-warning { font-size: 13px; padding: 14px 16px; }
+    .price-warning strong { font-size: 14px; }
+  }
+
+  /* ===== Section 13: Schedule ===== */
+  .schedule-table {
+    max-width: 720px;
+    margin: 0 auto;
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.04);
+  }
+
+  .schedule-row {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    border-bottom: 1px solid var(--gray-200);
+  }
+
+  .schedule-row:last-child {
+    border-bottom: none;
+  }
+
+  .schedule-time {
+    background: var(--accent-soft);
+    color: var(--accent);
+    padding: 20px 24px;
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 18px;
+    font-weight: 900;
+    letter-spacing: 0.08em;
+    display: flex;
+    align-items: center;
+  }
+
+  .schedule-content {
+    padding: 20px 32px;
+    font-size: 16px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    letter-spacing: 0.05em;
+  }
+
+  /* ===== Section 14: Conditions ===== */
+  .condition-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+
+  .condition-card {
+    background: var(--white);
+    border: 2px solid var(--accent);
+    padding: 32px 24px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(230,57,70,0.08);
+  }
+
+  .condition-num {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 42px;
+    font-weight: 900;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+
+  .condition-label {
+    font-size: 14px;
+    color: var(--ink-soft);
+    letter-spacing: 0.1em;
+  }
+
+  .condition-warning {
+    background: var(--accent);
+    color: var(--white);
+    padding: 20px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    border-radius: 4px;
+  }
+
+  /* ===== Section 15: Closing ===== */
+  .closing {
+    background: linear-gradient(135deg, #FFFFFF 0%, #FAF7F2 50%, #FFF0F1 100%);
+    color: var(--ink);
+    text-align: center;
+    padding: 120px 0;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .closing::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 800px;
+    height: 800px;
+    background: radial-gradient(circle, rgba(230,57,70,0.10) 0%, transparent 60%);
+    border-radius: 50%;
+  }
+
+  .closing-inner {
+    position: relative;
+    z-index: 2;
+  }
+
+  .closing-text {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 32px;
+    font-weight: 900;
+    line-height: 2;
+    letter-spacing: 0.1em;
+    margin-bottom: 48px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .closing-text .accent {
+    color: var(--accent);
+  }
+
+  .closing-info {
+    display: inline-block;
+    background: var(--white);
+    border: 2px solid var(--gold);
+    padding: 24px 48px;
+    margin-bottom: 40px;
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(212,169,58,0.12);
+  }
+
+  .closing-info-label {
+    font-size: 13px;
+    color: var(--ink-soft);
+    letter-spacing: 0.2em;
+    margin-bottom: 8px;
+  }
+
+  .closing-info-value {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 24px;
+    font-weight: 900;
+    color: var(--accent);
+    letter-spacing: 0.1em;
+  }
+
+  /* ===== Footer ===== */
+  .footer {
+    background: var(--ink);
+    color: var(--gray-300);
+    padding: 40px 0;
+    text-align: center;
+    font-size: 13px;
+    letter-spacing: 0.15em;
+  }
+
+  .footer strong {
+    color: var(--white);
+    display: block;
+    margin-bottom: 8px;
+    font-size: 16px;
+    letter-spacing: 0.2em;
+  }
+
+  /* ===== Responsive ===== */
+  @media (max-width: 768px) {
+    .free-ribbon {
+      padding: 14px 16px;
+      gap: 10px;
+      max-width: 340px;
+      margin-bottom: 28px;
+    }
+    .free-ribbon-icon { font-size: 16px; }
+    .free-ribbon-text { font-size: 18px; letter-spacing: 0.15em; }
+    .free-ribbon-text .em { font-size: 22px; }
+
+    .free-mega {
+      padding: 22px 24px;
+      border-width: 2px;
+    }
+    .free-mega-label { font-size: 11px; letter-spacing: 0.2em; }
+    .free-mega-text { font-size: 32px; letter-spacing: 0.08em; }
+    .free-mega-text .yen { font-size: 18px; margin-right: 6px; }
+
+    .section {
+      padding: 64px 0;
+    }
+
+    .section-title {
+      font-size: 26px;
+      margin-bottom: 32px;
+    }
+
+    .hero {
+      padding: 60px 0 80px;
+    }
+
+    .hero-title {
+      font-size: 30px;
+    }
+
+    .hero-sub {
+      font-size: 16px;
+    }
+
+    .hero-meta {
+      gap: 16px;
+    }
+
+    .hero-meta-value {
+      font-size: 26px;
+    }
+
+    .hero-meta-label {
+      font-size: 11px;
+    }
+
+    .cta-button {
+      font-size: 16px;
+      padding: 20px 40px;
+      width: 90%;
+      max-width: 320px;
+    }
+
+    .cta-button--large {
+      font-size: 18px;
+      padding: 22px 32px;
+    }
+
+    .problem-grid,
+    .improve-grid,
+    .pillar-grid,
+    .gift-grid,
+    .price-grid,
+    .condition-grid,
+    .years-flow {
+      grid-template-columns: 1fr;
+    }
+
+    .pillar-card {
+      border-right: none;
+      border-bottom: 2px solid var(--black);
+    }
+
+    .pillar-card:last-child {
+      border-bottom: none;
+    }
+
+    .price-card--primary {
+      transform: none;
+    }
+
+    .schedule-row {
+      grid-template-columns: 100px 1fr;
+    }
+
+    .schedule-time {
+      font-size: 14px;
+      padding: 16px 12px;
+    }
+
+    .schedule-content {
+      font-size: 14px;
+      padding: 16px 20px;
+    }
+
+    .challenge-stat-big {
+      font-size: 64px;
+    }
+
+    .years-big {
+      font-size: 96px;
+    }
+
+    .years-big-unit {
+      font-size: 32px;
+    }
+
+    .stance-text {
+      font-size: 20px;
+    }
+
+    .closing-text {
+      font-size: 20px;
+    }
+
+    .realization-to {
+      font-size: 24px;
+    }
+
+    .target-box {
+      padding: 40px 24px;
+    }
+
+    .target-list li {
+      font-size: 15px;
+      padding-left: 32px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== 0. TOP BANNER (clickable) ===== -->
+<header class="top-banner">
+  <a href="https://forms.gle/i9Z2cJNocC1Mbdbf8" target="_blank" rel="noopener" class="top-banner-link" aria-label="応募フォームはこちら">
+    <img src="public/images/top-banner.png" alt="店舗運営の裏側お見せします！ バックヤードツアー 無料ご招待！ 0円">
+  </a>
+</header>
+
+<!-- ===== Scroll Arrow ===== -->
+<div class="scroll-arrow" aria-hidden="true">
+  <span class="scroll-arrow-icon">↓</span>
+</div>
+
+<!-- ===== 1. CTA Band (under banner) ===== -->
+<section class="cta-band">
+  <div class="container cta-band-inner">
+    <div class="cta-band-headline">
+      <span class="cta-band-headline-date"><span class="em">7月14日</span> 開催</span>
+      <span class="cta-band-headline-sub">抽選制 ・ <span class="cta-band-headline-em">限定5社</span></span>
+    </div>
+
+    <a href="https://forms.gle/i9Z2cJNocC1Mbdbf8" class="cta-button cta-button--xl" target="_blank" rel="noopener">
+      今すぐ応募する
+    </a>
+
+    <div class="deadline-block">
+      <div class="deadline-block-label">APPLICATION DEADLINE</div>
+      <div class="deadline-block-date">6月20日<span class="deadline-block-time">0:00</span>まで</div>
+      <div class="deadline-block-note">抽選制 ・ 限定5社</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 2. TARGET ===== -->
+<section class="section">
+  <div class="container">
+    <div class="target-box">
+      <div class="target-label">参加対象者</div>
+      <h2 class="section-title section-title--center" style="margin-bottom: 32px;">
+        このツアーには<br><span class="accent">参加条件</span>があります。
+      </h2>
+      <ul class="target-list">
+        <li>3〜10店舗を運営しているラーメン店主・経営者</li>
+        <li>これから多店舗展開を考えている方</li>
+        <li>現場に危機感があり、変える意思がある方</li>
+        <li>仕組み化・組織化を本気で進めたい方</li>
+      </ul>
+      <div class="target-warning">
+        ※ 上記に該当しない方のお申込みはご遠慮ください。
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 3. PROBLEM ===== -->
+<section class="section section--black">
+  <div class="container">
+    <span class="section-number">PROBLEM</span>
+    <img class="person-accent" src="public/images/person-think.jpg" alt="" aria-hidden="true">
+    <h2 class="section-title section-title--center">
+      こんな悩み、<br><span class="accent">抱えていませんか？</span>
+    </h2>
+    <div class="problem-grid">
+      <div class="problem-card">
+        <div class="problem-num">01</div>
+        <h3 class="problem-title">店長交代で<br>売上が落ちる</h3>
+        <p class="problem-desc">人が変わるたびに売上が下がる。属人化したオペレーションが、組織の天井になっている。</p>
+      </div>
+      <div class="problem-card">
+        <div class="problem-num">02</div>
+        <h3 class="problem-title">教育が<br>バラバラ</h3>
+        <p class="problem-desc">店舗ごとに教え方が違う。新人が育つスピードも、到達点もバラつきが大きい。</p>
+      </div>
+      <div class="problem-card">
+        <div class="problem-num">03</div>
+        <h3 class="problem-title">接客に<br>ムラが出る</h3>
+        <p class="problem-desc">スタッフによってお客様への対応が違う。クレームの原因が「言葉」に頼った仕組みにある。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="scroll-arrow scroll-arrow--between" aria-hidden="true"><span class="scroll-arrow-icon">↓</span></div>
+
+<!-- ===== 4. STORY ===== -->
+<section class="section">
+  <div class="container">
+    <span class="section-number">STORY</span>
+    <h2 class="section-title">
+      改善数<span class="accent">2000以上！</span><br>天辺ダッシュカンパニーは、<span class="accent">改善の会社</span>
+    </h2>
+    <div class="story-timeline">
+      <div class="story-item">
+        <div class="story-year">2020 — コロナショック</div>
+        <h3 class="story-title">テイクアウト導入、時代に合わせて<br>もがき続けた</h3>
+        <p class="story-desc">テイクアウトショップをやってみたり、時代に合わせてもがき改善を行った。</p>
+      </div>
+      <div class="story-item">
+        <div class="story-year">2021 — 修正</div>
+        <h3 class="story-title">コロナ禍を抜け出し、<br>人材確保が困難な時代に</h3>
+        <p class="story-desc">売上が徐々に回復、しかし人材が集まらない。いままでのやり方では通用しない。人がいない中、どうすればいいのか——属人化から仕組み化へ舵を切った。</p>
+      </div>
+      <div class="story-item">
+        <div class="story-year">2022 — 全社展開</div>
+        <h3 class="story-title">改善を、管理職から<br>全従業員のものへ</h3>
+        <p class="story-desc">教育、職場環境、改善を管理職のものではなく、従業員全員で実施。</p>
+      </div>
+      <div class="story-item">
+        <div class="story-year">2026 — 現在</div>
+        <h3 class="story-title">改善を「文化」にした</h3>
+        <p class="story-desc">6年で会社全体で2000以上の改善実績。改善を文化にした。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 5. CHALLENGES ===== -->
+<section class="section section--black">
+  <div class="container">
+    <span class="section-number">CRISIS</span>
+    <h2 class="section-title section-title--center crisis-headline">
+      ラーメン業界にそびえ立つ<br>
+      <span class="accent">1000円の壁</span><br>
+      <span class="crisis-broken">ついに崩壊。</span>
+    </h2>
+    <p class="challenge-text">
+      <strong>お客様満足が得られない時代。</strong><br><br>
+      それでも、私たちは<strong>お客様満足を追いかける。</strong>
+    </p>
+  </div>
+</section>
+
+<div class="scroll-arrow scroll-arrow--between" aria-hidden="true"><span class="scroll-arrow-icon">↓</span></div>
+
+<!-- ===== 6. STANCE ===== -->
+<section class="section section--gray">
+  <div class="container">
+    <span class="section-number">OUR STANCE</span>
+    <h2 class="section-title section-title--center">
+      私たちは、<br><span class="accent">日本のラーメンを支える</span>企業
+    </h2>
+    <div class="stance-quote">
+      <p class="stance-text">
+        もう他の店は、<span class="accent">ライバルではない。</span><br>
+        コンビニのラーメン、カップラーメン、冷凍食品……<br>
+        そして、物価高、最低賃金アップ、少子化……<br>
+        <strong>私たちは繋がらないと、<br>この時代は乗り切れない！</strong>
+      </p>
+      <p class="stance-text stance-text--em">
+        だから、<span class="accent">店舗の裏側お見せします！</span>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 7. REALIZATION ===== -->
+<section class="section section--black">
+  <div class="container">
+    <span class="section-number">REALIZATION</span>
+    <h2 class="section-title section-title--center">
+      見て欲しいこと、<br><span class="accent">私たちのここまでの成果。</span>
+    </h2>
+    <div class="realization-box">
+      <div class="realization-from">「優秀な人」に頼る経営</div>
+      <div class="realization-arrow">▼</div>
+      <div class="realization-to">
+        組織の強化、<br>そして「仕組み化」
+      </div>
+    </div>
+    <p class="realization-next">
+      そして、<span class="accent">これからやろうとしていること</span>
+    </p>
+    <div class="realization-future">
+      <span class="realization-future-tag">NEXT</span>
+      <div class="realization-future-text">
+        <span class="ai-em">AI</span>を使った、<span class="accent">仕組み化</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA (mid) ===== -->
+<section class="cta-band cta-band--mid">
+  <div class="container cta-band-inner">
+    <div class="cta-band-mid-lead">
+      ここまでの成果と、これからの「AI×仕組み化」を<br>
+      <span class="accent">現場でそのままご覧いただけます。</span>
+    </div>
+    <a href="https://forms.gle/i9Z2cJNocC1Mbdbf8" class="cta-button cta-button--xl" target="_blank" rel="noopener">
+      今すぐ応募する
+    </a>
+    <div class="deadline-block">
+      <div class="deadline-block-label">APPLICATION DEADLINE</div>
+      <div class="deadline-block-date">6月20日<span class="deadline-block-time">0:00</span>まで</div>
+      <div class="deadline-block-note">抽選制 ・ 限定5社</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 8. 6 YEARS ===== -->
+<section class="section">
+  <div class="container">
+    <span class="section-number">6 YEARS</span>
+    <h2 class="section-title section-title--center">
+      6年間、<span class="accent">小さく直し続けた</span>結果
+    </h2>
+    <div class="years-hero">
+      <div class="years-big">2000<span class="years-big-unit">+</span></div>
+      <div class="years-label">改善実績（実行ベース）</div>
+    </div>
+    <div class="years-flow">
+      <div class="years-step">小さく直す</div>
+      <div class="years-step">毎月改善する</div>
+      <div class="years-step">現場に落とす</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 9. 4 IMPROVEMENTS ===== -->
+<section class="section section--gray" style="position: relative;">
+  <div class="container">
+    <span class="section-number">IMPROVEMENTS</span>
+    <img class="person-accent person-accent--right" src="public/images/person-chef.jpg" alt="" aria-hidden="true">
+    <h2 class="section-title">
+      具体的に<span class="accent">何を変えたのか？</span><br>4つの実例
+    </h2>
+    <div class="improve-grid">
+      <div class="improve-card">
+        <div class="improve-num">1</div>
+        <h3 class="improve-title">だれでもできる。<br>言葉が通じなくても。</h3>
+        <div class="improve-result">入社1日目から動ける仕組み</div>
+        <p class="improve-desc">初日から戦力化。教える側の負担を減らし、新人が迷わず動ける環境を構築。OJTの属人化を完全に解消。</p>
+      </div>
+      <div class="improve-card">
+        <div class="improve-num">2</div>
+        <h3 class="improve-title">店長で差がでない<br>店づくり</h3>
+        <div class="improve-result">見れば分かる。だれでも分かる。</div>
+        <p class="improve-desc">教育も職場環境も、視覚・動線・配置で、現場が自然に動く設計に。</p>
+      </div>
+      <div class="improve-card">
+        <div class="improve-num">3</div>
+        <h3 class="improve-title">接客の下ブレを<br>なくす仕組み</h3>
+        <div class="improve-result">体験の標準化</div>
+        <p class="improve-desc">誰が立っても、お客様への提供価値が下がらない。接客の最低ラインを構造的に担保。</p>
+      </div>
+      <div class="improve-card">
+        <div class="improve-num">4</div>
+        <h3 class="improve-title">人材教育から<br>「人財」教育へ</h3>
+        <div class="improve-result">労働力から、利益を産むスタッフへ</div>
+        <p class="improve-desc">やる気がでる、教育設計。スタッフ一人ひとりを「財産」として育てる。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 10. 3 PILLARS ===== -->
+<section class="section">
+  <div class="container">
+    <span class="section-number">WHAT YOU SEE</span>
+    <h2 class="section-title section-title--center">
+      当日、お見せする<br><span class="accent">3本柱</span>
+    </h2>
+    <div class="pillar-grid">
+      <div class="pillar-card">
+        <div class="pillar-num">PILLAR 01</div>
+        <div class="pillar-icon">店</div>
+        <h3 class="pillar-title">店舗運営</h3>
+        <p class="pillar-desc">オペレーション、シフト、原価管理、KPI管理、販促製作など、現場を回す全体設計を公開。</p>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-num">PILLAR 02</div>
+        <div class="pillar-icon">環</div>
+        <h3 class="pillar-title">環境</h3>
+        <p class="pillar-desc">厨房レイアウト、動線設計、什器配置。「言葉に頼らない仕組み」を実際の現場で。</p>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-num">PILLAR 03</div>
+        <div class="pillar-icon">教</div>
+        <h3 class="pillar-title">教育</h3>
+        <p class="pillar-desc">入社1日目から使えるカリキュラムシート。教育の標準化を実物でご紹介。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 11. GIFTS ===== -->
+<section class="section section--black">
+  <div class="container">
+    <span class="section-number">SPECIAL GIFT</span>
+    <h2 class="section-title section-title--center">
+      参加者全員に<br><span class="accent">5つのプレゼント</span>
+    </h2>
+    <p class="gift-intro">当社が実際に使っている資産を、そのまま持ち帰れます。</p>
+    <div class="gift-grid">
+      <div class="gift-card">
+        <div class="gift-badge">GIFT 01</div>
+        <div class="gift-num">①</div>
+        <p class="gift-tagline">価格設定や販促に便利</p>
+        <div class="gift-title">原価計算表</div>
+      </div>
+      <div class="gift-card">
+        <div class="gift-badge">GIFT 02</div>
+        <div class="gift-num">②</div>
+        <p class="gift-tagline">販促やpop作成の基本</p>
+        <div class="gift-title">飲食店デザイン<br>虎の巻</div>
+      </div>
+      <div class="gift-card">
+        <div class="gift-badge">GIFT 03</div>
+        <div class="gift-num">③</div>
+        <p class="gift-tagline">店長育成に必要な知識満載！</p>
+        <div class="gift-title">特定技能2号<br>AI学習ツール</div>
+      </div>
+      <div class="gift-card">
+        <div class="gift-badge">GIFT 04</div>
+        <div class="gift-num">④</div>
+        <p class="gift-tagline">明日から使える、数字も掲載<br>ロス成功事例集！</p>
+        <div class="gift-title">ロス<br>コントロール集</div>
+      </div>
+      <div class="gift-card gift-card--bonus">
+        <div class="gift-badge">GIFT 05</div>
+        <div class="gift-num">⑤</div>
+        <p class="gift-tagline">デザイン部発足記念<br>デザイン費用 <span class="accent">3万円分</span>進呈！</p>
+        <div class="gift-title">デザイン<br>3万円分チケット</div>
+      </div>
+      <div class="gift-illustration" aria-hidden="true">
+        <img src="public/images/person-cheer.jpg" alt="">
+        <p class="gift-illustration-text">受け取りを<br>楽しみにお待ちください！</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 12. PRICING ===== -->
+<section class="section section--gray">
+  <div class="container">
+    <span class="section-number">PRICING</span>
+    <h2 class="section-title section-title--center">参加料金</h2>
+    <div class="price-grid">
+      <div class="price-card price-card--primary">
+        <div class="price-target">店主・経営者</div>
+        <div class="price-amount">10,000<span class="price-unit">円</span></div>
+        <div class="price-note">税込 / お一人様</div>
+      </div>
+      <div class="price-card">
+        <div class="price-target">同行者</div>
+        <div class="price-amount">5,000<span class="price-unit">円</span></div>
+        <div class="price-note">税込 / お一人様</div>
+      </div>
+    </div>
+    <p class="price-payment">当日、<strong>現金</strong>でお支払いください。</p>
+    <div class="price-warning">
+      ※ 経営者の方<strong>1名のみ</strong>でのご参加はできません。<br><strong>2名以上</strong>でご参加ください。
+    </div>
+  </div>
+</section>
+
+<!-- ===== 13. SCHEDULE ===== -->
+<section class="section">
+  <div class="container">
+    <span class="section-number">SCHEDULE</span>
+    <h2 class="section-title section-title--center">当日のスケジュール</h2>
+    <div class="schedule-table">
+      <div class="schedule-row">
+        <div class="schedule-time">9:30</div>
+        <div class="schedule-content">集合・受付</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">9:45</div>
+        <div class="schedule-content">オリエンテーション・会社紹介</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">10:00</div>
+        <div class="schedule-content">改善事例発表</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">10:30</div>
+        <div class="schedule-content">店舗バックヤードツアー</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">11:00</div>
+        <div class="schedule-content">試食タイム</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">12:00</div>
+        <div class="schedule-content">仕組み化セミナー</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">13:30</div>
+        <div class="schedule-content">Q&A・個別相談</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">14:00</div>
+        <div class="schedule-content">解散</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 14. CONDITIONS ===== -->
+<section class="section section--black">
+  <div class="container">
+    <span class="section-number">CONDITIONS</span>
+    <h2 class="section-title section-title--center">
+      <span class="accent">限定参加</span>のため、<br>条件があります
+    </h2>
+    <div class="condition-grid">
+      <div class="condition-card">
+        <div class="condition-num">5社</div>
+        <div class="condition-label">参加企業数の上限</div>
+      </div>
+      <div class="condition-card">
+        <div class="condition-num">3名</div>
+        <div class="condition-label">1社あたり最大人数</div>
+      </div>
+      <div class="condition-card">
+        <div class="condition-num">必須</div>
+        <div class="condition-label">店主の参加</div>
+      </div>
+    </div>
+    <div class="condition-warning">
+      ※ 店主・経営者ご本人の参加が必須です（同行者のみの参加はできません）
+    </div>
+  </div>
+</section>
+
+<!-- ===== 15. CLOSING ===== -->
+<section class="closing">
+  <div class="container closing-inner">
+    <span class="section-number">FROM US TO YOU</span>
+    <img class="person-accent" src="public/images/person-cheer.jpg" alt="" aria-hidden="true">
+    <div class="free-mega">
+      <div class="free-mega-label">SPECIAL INVITATION</div>
+      <div class="free-mega-text">無料ご招待</div>
+    </div>
+    <p class="closing-text">
+      迷ってるなら、<br>
+      <span class="accent">来てみてください。</span><br>
+      見て、聞いて、<br>
+      使えると思ったら<br>
+      持ち帰ってください。
+    </p>
+    <div class="closing-info">
+      <div class="closing-info-label">開催日</div>
+      <div class="closing-info-value">2026年 7月14日</div>
+    </div>
+    <br>
+
+    <a href="https://forms.gle/i9Z2cJNocC1Mbdbf8" class="cta-button cta-button--large" target="_blank" rel="noopener">
+      今すぐ申し込む
+    </a>
+
+    <div class="deadline-block" style="margin-top: 28px;">
+      <div class="deadline-block-label">APPLICATION DEADLINE</div>
+      <div class="deadline-block-date">6月20日<span class="deadline-block-time">0:00</span>まで</div>
+      <div class="deadline-block-note">抽選制 ・ 限定5社</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <strong>天辺ダッシュカンパニー</strong>
+    年商15億 / グループ16店舗運営 / 創業20年 / 自社工場運営<br>
+    © Teppen Dash Company. All rights reserved.
+  </div>
+</footer>
+
+<!-- ===== FLOATING BAND ===== -->
+<div class="floating-band" role="region" aria-label="申込締切カウントダウン">
+  <div class="floating-band-inner">
+    <div class="floating-countdown" data-deadline="2026-06-20T00:00:00+09:00">
+      <span class="floating-countdown-label">
+        <span class="floating-countdown-badge">無料招待</span>
+        <span class="floating-countdown-deadline">応募締切まで</span>
+      </span>
+      <div class="cd-cell"><div class="cd-num cd-days">--</div><div class="cd-unit">DAY</div></div>
+      <div class="cd-cell"><div class="cd-num cd-hours">--</div><div class="cd-unit">HR</div></div>
+      <div class="cd-cell"><div class="cd-num cd-min">--</div><div class="cd-unit">MIN</div></div>
+      <div class="cd-cell"><div class="cd-num cd-sec">--</div><div class="cd-unit">SEC</div></div>
+    </div>
+    <a href="https://forms.gle/i9Z2cJNocC1Mbdbf8" class="floating-band-cta" target="_blank" rel="noopener">
+      今すぐ応募する →
+    </a>
+  </div>
+</div>
+
+<script>
+(function() {
+  var deadline = new Date('2026-06-20T00:00:00+09:00').getTime();
+  function pad(n) { return n < 10 ? '0' + n : '' + n; }
+  function tick() {
+    var diff = deadline - Date.now();
+    var d, h, m, s;
+    if (diff <= 0) { d = 0; h = 0; m = 0; s = 0; }
+    else {
+      d = Math.floor(diff / 86400000);
+      h = Math.floor((diff % 86400000) / 3600000);
+      m = Math.floor((diff % 3600000) / 60000);
+      s = Math.floor((diff % 60000) / 1000);
+    }
+    document.querySelectorAll('.cd-days').forEach(function(el){ el.textContent = d; });
+    document.querySelectorAll('.cd-hours').forEach(function(el){ el.textContent = pad(h); });
+    document.querySelectorAll('.cd-min').forEach(function(el){ el.textContent = pad(m); });
+    document.querySelectorAll('.cd-sec').forEach(function(el){ el.textContent = pad(s); });
+  }
+  tick();
+  setInterval(tick, 1000);
+})();
+</script>
+
+</body>
+</html>
